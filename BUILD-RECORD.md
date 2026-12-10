@@ -89,6 +89,17 @@ Trim: "has been escorted" → "was escorted" (−5, same meaning, same punchline
 **Runner-up (126 chars):**
 > Your session expired. You spent an hour building something beautiful; it took four seconds to forget you. Please log in again.
 
+## Champion swap (10 Des 2026 ~07:45 WIB — after independent verification)
+
+- Independent verifier: 7/8 PASS; area 7 **FAIL originality**. A1's concept ("For your security" excuse → destroy the unsaved draft) is identical to the PDF archetype 1 example ("For your security, we logged you out and incinerated your unsaved draft..."). Per the One Line originality lesson (10 Des), A1 is **disqualified** from championship contention, even though it won the first tournament. The builder's hard filter had already dropped A3 for the same reason but missed A1.
+- **New champion: E5** (tournament runner-up, lost to A1 by a hair). E5 verified against all 6 PDF archetype examples: its concept (sunk-cost time asymmetry — an hour building vs four seconds to forget; personified forgetting) differs from every PDF example (security destruction, ex/breakup, gaslighting the slow user, false-hope backup, existential "nothing lasts", timer mocking). Concrete details (an hour, four seconds), strong sting, pure ASCII.
+- Swap executed clean-room: old main.py deleted unread; new main.py written fresh in 2 write/edit messages (program + hardening: banned-cliche and notice-completeness gates). README updated to E5.
+
+**New champion (126 chars / 126 bytes):**
+> Your session expired. You spent an hour building something beautiful; it took four seconds to forget you. Please log in again.
+
 ## Tests
 
 `main.py` run 10× — 10/10 byte-identical output, 115 characters (117 bytes UTF-8), no trailing newline, no stdout. See test log in the build folder.
+
+**After swap to E5:** `main.py` run 10× with temp output dirs — 10/10 exit 0, stdout/stderr 0 bytes, byte-identical output, SHA256 c7a31ef84278779934ee905ea94578eb6749394b3f61e793e5c62f3426dc2562, output exactly E5, 126 characters / 126 bytes / 21 words, no trailing newline, pure ASCII.

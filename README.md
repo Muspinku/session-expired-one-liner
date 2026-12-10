@@ -8,9 +8,9 @@ A [make.fun](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-l
 
 ## The line
 
-> For your security, your session has expired. Please log in again — your unsaved work was escorted off the premises.
+> Your session expired. You spent an hour building something beautiful; it took four seconds to forget you. Please log in again.
 
-115 characters, one line, no trailing newline.
+126 characters, one line, no trailing newline.
 
 ## How it works
 
